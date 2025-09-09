@@ -33,7 +33,7 @@ const ContactSection = () => {
   const socialLinks = [
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/manuth-lochana-8940a4347/",
+      url: "https://www.linkedin.com/in/manuth-lochana/",
       icon: <Linkedin className="w-6 h-6" />,
       color: "hover:text-blue-600"
     },
@@ -45,7 +45,7 @@ const ContactSection = () => {
     },
     {
       name: "Email",
-      url: "mailto:hello@manuthlochana.dev",
+      url: "mailto:manuthlochana01@gmail.com",
       icon: <Mail className="w-6 h-6" />,
       color: "hover:text-red-600"
     }
@@ -137,7 +137,7 @@ const ContactSection = () => {
                 <div className="space-y-4">
                   <div className="flex items-center text-muted-foreground">
                     <Mail className="w-5 h-5 mr-3 text-primary" />
-                    <span>hello@manuthlochana.dev</span>
+                    <span>manuthlochana01@gmail.com</span>
                   </div>
                   <div className="flex items-center text-muted-foreground">
                     <div className="w-5 h-5 mr-3 flex items-center justify-center">
