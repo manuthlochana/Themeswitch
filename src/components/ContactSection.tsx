@@ -167,7 +167,7 @@ const ContactSection = () => {
                           {link.name}
                         </div>
                         <div className="text-sm text-muted-foreground">
-                          {link.name === "Email" ? "hello@manuthlochana.dev" : `@manuthlochana`}
+                          {link.name === "Email" ? "manuthlochana01@gmail.com" : `@manuthlochana`}
                         </div>
                       </div>
                     </a>
